@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вязаные имена из трикотина</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Шапка -->
+  <header>
+    <div class="logo">Вязаные имена</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Главная</a></li>
+        <li><a href="#gallery">Галерея</a></li>
+        <li><a href="#price">Прайс</a></li>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#contact">Контакты</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Баннер -->
+  <section id="home" class="hero">
+    <h1>Создаем уникальные вязанные имена из трикотина</h1>
+    <p>Для вашего особенного события!</p>
+   <button class="zakaz"><a href="https://t.me/sainka16" target="_blank">Заказать сейчас</a></button> 
+  
+   </section>
+
+   <section><!-- Анимация клубков -->
+         
+    <!-- Иконки ниток -->
+    <div class="yarn" style="top: 10%; left: 50%;"></div>
+    <div class="yarn" style="top: 30%; left: 25%;"></div>
+    <div class="yarn" style="top: 25%; left: 85%;"></div>
+    
+    <!-- Плюшевые мишки -->
+    <div class="teddy" style="top: 10%; left: 20%;"></div>
+    <div class="teddy" style="top: 40%; left: 70%;"></div>
+    
+    <!-- Декоративные ниточки -->
+    <div class="thread" style="top: 9%;"></div>
+    <div class="thread" style="top: 52%; animation-delay: 2s;"></div>
+   </section>
+
+  <!-- Галерея -->
+  <section id="gallery" class="gallery">
+    <h2 class="zag">Галерея работ</h2>
+    <div class="gallery-grid">
+      <img src="pho1.jpg" alt="Имя 1">
+      <img src="pho2.jpg" alt="Имя 2">
+      <img src="pho3.jpg" alt="Имя 3">
+      <img src="pho7.jpg" alt="Имя 2">
+      <!-- Добавить остальные изображения -->
+    </div>
+  </section>
+
+  <!-- Прайс-лист -->
+  <section id="price" class="price-list">
+    <h2 class="zag">Прайс-лист</h2>
+    <table>
+
+     <!--Price photo-->
+     <div class="gallery1">
+      <!-- Фото 1 -->
+      <div class="photo-container" onclick="toggleInfo(this)">
+          <img src="pho6.jpg" alt="Фото 1" class="photo">
+          <div class="info-text">
+              <h3>Количество букв:</h3>
+              <p>3 буквы по 500₽</p>
+          </div>
+      </div>
+      
+      <!-- Фото 2 -->
+      <div class="photo-container" onclick="toggleInfo(this)">
+          <img src="pho8.jpg" alt="Фото 2" class="photo">
+          <div class="info-text">
+              <h3>Авторским трафаретом:</h3>
+              <p>Имена с трафаретом по 800₽</p>
+          </div>
+      </div>
+      
+      <!-- Фото 3 -->
+      <div class="photo-container" onclick="toggleInfo(this)">
+          <img src="pho9.jpg" alt="Фото 3" class="photo">
+          <div class="info-text">
+              <h3>Количество букв:</h3>
+              <p>5 буквы по 1000₽</p>
+          </div>
+      </div>
+      
+      <!-- Фото 4 -->
+      <div class="photo-container" onclick="toggleInfo(this)">
+          <img src="pho4.jpg" alt="Фото 4" class="photo">
+          <div class="info-text">
+              <h3>Количество букв:</h3>
+              <p>6 буквы по 1200₽</p>
+          </div>
+      </div>
+  </div>
+
+  <script>
+      function toggleInfo(element) {
+          element.classList.toggle('active');
+          
+          // Закрываем другие открытые элементы
+          document.querySelectorAll('.photo-container').forEach(item => {
+              if(item !== element && item.classList.contains('active')) {
+                  item.classList.remove('active');
+              }
+          });
+      }
+  </script>
+
+      <tr>
+        <th>Дополнительно:</th>
+        <th>Стоимость</th>
+      </tr>
+      <tr>
+        <td>Цветы в буквах</td>
+        <td>+15₽/шт.</td>
+      </tr>
+      <tr>
+        <td>Помпоны</td>
+        <td>+25₽/шт.</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- О нас -->
+  <section id="about" class="about-us">
+    <h2 class="about-zag">О нас</h2>
+    <p class="about-txt">Меня зовут Саина, и я не только счастливая мама двух замечательных мальчишек, но и создательница теплых, душевных вещей<b>с именной вышивкой из трикотана.</b> 
+    <br>Моя любовь к рукоделию началась именно с желания окружить своих детей чем-то особенным – чтобы их вещи были не просто красивыми, но и <b>уникальными, наполненными заботой.</b> Так появилась идея создавать <b>персонализированные вышивки</b>, которые превращают обычные предметы в <b>эксклюзивные аксессуары с историей</b>.<br> 
+      <br><b>Почему я выбрала именно вышивку имен?</b><br>  
+       <br>✨<b>Это личное</b> – имя несет в себе энергетику, и приятно, когда оно становится стильным элементом одежды или интерьера.  
+      <br>✨<b>Это практично</b> – трикотажная основа мягкая, удобная и подходит даже для самых нежных детских вещей.  
+      <br>✨<b>Это память</b> – такие изделия остаются на года, напоминая о важных моментах жизни.<br>
+      <br>Я вкладываю в каждую работу <b>частичку души</b>, потому что знаю, как важно, чтобы вещь радовала не только глаз, но и сердце.<br>
+      <br>Хотите <b>именной свитшот для сына</b>, <b>парные футболки для семьи</b> или <b>трогательный подарок близкому человеку</b>? <br>Добро пожаловать в мой мир уюта и творчества!<br>
+      <br>💙 <b>С любовью, Саина – мама, рукодельница и ваш проводник в мир персонализированной вышивки.</b> 💙</p>
+  </section>
+
+
+  <title>Авто-слайдер</title>
+    <style>
+        .slider-container {
+            position: relative;
+            max-width: 650px;
+            margin: 0 auto;
+            overflow: hidden;
+        }
+        
+        .slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        
+        .slide {
+            min-width: 100%;
+            box-sizing: border-box;
+        }
+        
+        .slide img {
+            width: 65%;
+            margin-left: 0;
+            display: block;
+        }
+        
+        .dots {
+            text-align: center;
+            margin-top: 10px;
+        }
+        
+        .dot {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            margin: 0 5px;
+            background-color: #bbb;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+        
+        .dot.active {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="slider-container">
+        <div class="slider">
+            <div class="slide" style="margin-left: 80px;">
+                <img src="pho5.jpg" alt="Фото 1">
+            </div>
+            <div class="slide" style="margin-left: 80px;">
+                <img src="pho7.jpg" alt="Фото 2">
+            </div>
+            <div class="slide" style="margin-left: 10px; ">
+                <img src="pho8.jpg" alt="Фото 3">
+            </div>
+            <div class="slide" style="margin-left: 20px; ">
+              <img src="pho9.jpg" alt="Фото 4">
+          </div>
+        </div>
+        
+        <div class="dots">
+          <span class="dot active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+      </div>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const dots = document.querySelectorAll('.dot');
+        const slider = document.querySelector('.slider');
+        const totalSlides = slides.length;
+        
+        // Автоматическая прокрутка
+        setInterval(() => {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlider();
+        }, 3000);
+        
+        // Клик по точкам
+        dots.forEach((dot, index) => {
+            dot.addEventListener('click', () => {
+                currentSlide = index;
+                updateSlider();
+            });
+        });
+        
+        function updateSlider() {
+            slider.style.transform = `translateX(-${currentSlide * 100}%)`;
+            
+            // Обновление активной точки
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+    </script>
+
+  <!-- Контакты -->
+  <section id="contact" class="contact">
+    <h2 class="zag">Контакты</h2>
+    <form>
+      <input type="text" placeholder="Имя">
+      <input type="email" placeholder="Email">
+      <textarea placeholder="Сообщение"></textarea>
+      <button>Отправить</button>
+    </form>
+  </section>
+
+  <!-- Подвал -->
+  <footer>
+    <div class="social-links">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">VKontakte</a>
+      <a href="#"> <a href="https://wa.me/+79644216680" class="whatsapp-button" target="_blank"> WhatsApp </a></a>
+    </div>
+    <p>© 2023 Вязаные имена из трикотина</p>
+  </footer>
+</body>
+</html>
